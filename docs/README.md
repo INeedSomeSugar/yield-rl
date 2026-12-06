@@ -19,7 +19,6 @@
 | 文档 | 内容 | 何时读 |
 | --- | --- | --- |
 | [PREFILTER_REVIEW_AND_PLAN_2026-11-10.md](PREFILTER_REVIEW_AND_PLAN_2026-11-10.md) | 固定预筛结果复算、关键问题与下一轮证据优先方案 | 解读 2026-11-10 实验、规划复验 |
-| [NEXT_EXPERIMENT_PROMPT_2026-11-10.md](NEXT_EXPERIMENT_PROMPT_2026-11-10.md) | 下一轮实验的完整执行方案：目标、35 终点矩阵、指标、预算与交付 | 对照已执行方案与冻结记录 |
 | [LEARNING_GUIDE.md](LEARNING_GUIDE.md) | 从代码理解 SFT、GRPO 与采样 | 首次读源码 |
 | [PROTOCOL.md](PROTOCOL.md) | 实验协议与终点、预算、冻结规则 | 核对实验口径 |
 | [REPRODUCING_LOCAL.md](REPRODUCING_LOCAL.md) | 本机（RTX3060 Laptop）复现步骤 | 在笔记本环境复跑 |

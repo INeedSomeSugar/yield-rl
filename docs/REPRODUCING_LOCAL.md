@@ -48,7 +48,7 @@ runner 的旧默认参数指向已经中断的 NF4/SDPA 轮次，当前必须显
 
 每个 `runs/<name>/source_snapshot/` 包含当时的源码、配置与依赖记录。历史 NF4/SDPA 与新 NF4/eager 的模型、训练池或评测规模不同，分别报告，不能拼成一次受控实验。训练题疑义审计见 `reports/training_label_audit.json`；旧奖励和参考答案保持原样。
 
-台式机从 [CODEX_PROMPT_ZH.md](../migration/CODEX_PROMPT_ZH.md) 开始实查 AMD 环境，重新建立共同 SFT 起点。不能在只有历史指标、没有权重的 Git 克隆中直接使用本机接续命令，并声称重新训练。
+台式机环境需先实查 AMD ROCm 支持并重新建立共同 SFT 起点（见 [DESKTOP_SETUP_20261105.md](DESKTOP_SETUP_20261105.md)）。不能在只有历史指标、没有权重的 Git 克隆中直接使用本机接续命令，并声称重新训练。
 
 ## 结果入口
 
