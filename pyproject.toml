@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "reasoning-rl-lab"
 version = "0.1.0"
-description = "Reproducible small-model reasoning post-training and difficulty-aware GRPO sampling"
+description = "Budget-aware LLM post-training with difficulty-aware GRPO sampling and effective throughput optimization."
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "transformers==4.57.1", "peft==0.17.1", "trl==0.23.1",
@@ -13,6 +13,9 @@ dependencies = [
   "PyYAML==6.0.2", "safetensors==0.6.2", "matplotlib==3.10.6",
   "scikit-learn==1.7.2", "pytest==8.4.2", "psutil==7.1.0"
 ]
+
+[project.urls]
+Repository = "https://github.com/INeedSomeSugar/yield-rl"
 
 [project.scripts]
 rrl = "reasoning_rl.cli:main"

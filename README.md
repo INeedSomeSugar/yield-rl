@@ -1,4 +1,4 @@
-# ReasoningRL Lab
+# YieldRL
 
 **面向有限计算预算的 GRPO 训练效率实验，从 SFT 异常诊断到难度感知采样。**
 
@@ -126,5 +126,5 @@ flowchart TD
 ## 文档与许可
 
 - **学习与复现。** [源码学习指南](docs/LEARNING_GUIDE.md) · [硬件与预算](docs/HARDWARE_AND_BUDGET.md) · [相关工作](docs/RELATED_WORK.md) · [固定预筛复盘](docs/PREFILTER_REVIEW_AND_PLAN_2026-11-10.md) · [文档导航](docs/INDEX.md) · [完整索引](docs/README.md)
-- **已发布适配器。** [早期固定预筛](https://github.com/INeedSomeSugar/reasoning-rl-lab/releases/tag/fixed-prefilter-dev-20261110) · [发布校验](environment/desktopfilter_20261110-github-publication.json) · [SFT 排查与缓存采样](https://github.com/INeedSomeSugar/reasoning-rl-lab/releases/tag/desktop-repair-cache-dev-20261106) · [发布校验](environment/desktoprepair_20261106_152712-github-publication.json)
+- **已发布适配器。** [早期固定预筛](https://github.com/INeedSomeSugar/yield-rl/releases/tag/fixed-prefilter-dev-20261110) · [发布校验](environment/desktopfilter_20261110-github-publication.json) · [SFT 排查与缓存采样](https://github.com/INeedSomeSugar/yield-rl/releases/tag/desktop-repair-cache-dev-20261106) · [发布校验](environment/desktoprepair_20261106_152712-github-publication.json)
 - **许可。** 项目源码采用 MIT 许可，基础模型与数据沿用各自条款。[项目许可](LICENSE) · [第三方许可](docs/THIRD_PARTY.md)

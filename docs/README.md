@@ -1,4 +1,4 @@
-# ReasoningRL Lab 文档索引
+# YieldRL 文档索引
 
 本目录存放实验协议、复现步骤与来源说明。**结果与证据不在这里**：对照报告在 [`reports/comparisons/`](../reports/comparisons/)，运行记录在 [`runs/`](../runs/) 与 [`experiments/`](../experiments/)。
 
